@@ -8,6 +8,7 @@ members = [
     "ethereum-uniswap-v2",
     "ethereum-uniswap-v3",
     "ethereum-pancakeswap-v3",
+    "ethereum-ring-v2",
     "ethereum-sfrax",
     "ethereum-sfraxeth",
     "ethereum-uniswap-v3-logs-only",
